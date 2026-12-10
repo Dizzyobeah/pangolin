@@ -81,7 +81,7 @@ services:
       - dokploy-network   # lets Pangolin's Traefik reach dokploy-traefik
 
   traefik:
-    image: docker.io/traefik:v3.7.16
+    image: docker.io/traefik:v3.8.1
     container_name: traefik
     restart: unless-stopped
     network_mode: service:gerbil   # ports are published on gerbil
