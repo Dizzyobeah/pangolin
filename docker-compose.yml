@@ -42,7 +42,7 @@ services:
         render /templates/traefik/rules/middlewares.yml.tmpl /out/traefik/rules/middlewares.yml
 
   pangolin:
-    image: docker.io/fosrl/pangolin:1.26.0
+    image: docker.io/fosrl/pangolin:1.28.3
     container_name: pangolin
     restart: unless-stopped
     depends_on:
@@ -122,7 +122,7 @@ services:
       retries: 15
 
   newt:
-    image: docker.io/fosrl/newt:1.20.0
+    image: docker.io/fosrl/newt:1.22.1
     container_name: newt
     restart: unless-stopped
     environment:
